@@ -84,8 +84,8 @@ list what changed and any steps for that version.
 **Hear about new versions:** turn on **Settings → General & backup → Updates → Check for new versions** (off by
 default). Once a day the bridge reads the latest release from this repository and shows a notice on the dashboard with
 links to the release notes and the installer. It never downloads or installs anything, and sends nothing but the
-request. Available in 1.7.6 and later. **A site on 1.8.0 must install 1.8.1 or later by hand once**, because the
-repository moved from github.com/LarLTU to DLL-Digital; later versions find updates on their own again.
+request. **A site on 1.8.0 must install 1.8.1 or later by hand once**, because the repository moved from
+github.com/LarLTU to DLL-Digital; later versions find updates on their own again.
 
 ## Security
 
@@ -103,10 +103,10 @@ repository moved from github.com/LarLTU to DLL-Digital; later versions find upda
 ## License and notices
 
 Weather Bridge for Metasys is proprietary software, © 2026 DLL Technologies LLC (DLL Digital), all rights reserved.
-Installing, copying or using it is subject to the [license agreement](LICENSE), which the installer (1.7.7 and later)
-also shows. Only the released installers are licensed for use; nothing here grants a right to redistribute them. The
-open-source components the program includes, and the terms of the weather data sources it uses (OpenWeather,
-MET Norway, US National Weather Service), are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Installing, copying or using it is subject to the [license agreement](LICENSE), which the installer also shows. Only
+the released installers are licensed for use; nothing here grants a right to redistribute them. The open-source
+components the program includes, and the terms of the weather data sources it uses (OpenWeather, MET Norway, US
+National Weather Service), are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 Weather data and forecasts can be wrong, late or missing. Make sure the building's sequences behave safely when a
 weather point is stale or unavailable.
