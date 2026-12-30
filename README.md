@@ -44,7 +44,7 @@ product, is not supported by JCI, and has no ties to JCI. It interacts with Meta
 | Item | Details |
 |---|---|
 | Server | 64-bit Windows Server 2016 / Windows 10 or later; Windows Server 2022 or later, or Windows 11, recommended. It can be the ADX/OAS itself. No .NET, IIS or SQL Server needed. |
-| Network | HTTPS to `api.openweathermap.org` and `api.met.no` (and `api.weather.gov` if National Weather Service data is used), directly or through a proxy, and HTTPS to the Metasys site server. |
+| Network | HTTPS to `api.openweathermap.org` and `api.met.no` (and `api.weather.gov` if National Weather Service data is used, and `api.github.com` if the update check is on), directly or through a proxy, and HTTPS to the Metasys site server. |
 | Metasys | Metasys 16 with the REST API. The **MONCMD-API** license is needed for reads, writes and commands. |
 | Metasys account | A dedicated account allowed to use the API and to read and write objects, and to create objects if the bridge creates the points. |
 | OpenWeather | An API key (the free tier is enough). A One Call 3.0 subscription is optional. New keys can take up to 2 hours to work. |
