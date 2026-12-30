@@ -45,7 +45,7 @@ product, is not supported by JCI, and has no ties to JCI. It interacts with Meta
 |---|---|
 | Server | 64-bit Windows Server 2016 / Windows 10 or later; Windows Server 2022 or later, or Windows 11, recommended. It can be the ADX/OAS itself. No .NET, IIS or SQL Server needed. |
 | Network | HTTPS to `api.openweathermap.org` and `api.met.no` (and `api.weather.gov` if National Weather Service data is used), directly or through a proxy, and HTTPS to the Metasys site server. |
-| Metasys | Metasys 16 with the REST API. The **MONCMD-API** licence is needed for reads, writes and commands. |
+| Metasys | Metasys 16 with the REST API. The **MONCMD-API** license is needed for reads, writes and commands. |
 | Metasys account | A dedicated account allowed to use the API and to read and write objects, and to create objects if the bridge creates the points. |
 | OpenWeather | An API key (the free tier is enough). A One Call 3.0 subscription is optional. New keys can take up to 2 hours to work. |
 | Contact | An email address or web page for the site operator, which MET Norway and the National Weather Service require. |
@@ -84,12 +84,11 @@ list what changed and any steps for that version.
 **Hear about new versions:** turn on **Settings → General & backup → Updates → Check for new versions** (off by
 default). Once a day the bridge reads the latest release from this repository and shows a notice on the dashboard with
 links to the release notes and the installer. It never downloads or installs anything, and sends nothing but the
-request. **A site on 1.8.0 must install 1.8.1 or later by hand once**, because the repository moved from
-github.com/LarLTU to DLL-Digital; later versions find updates on their own again.
+request.
 
 ## Security
 
-- **HTTPS only.** The web interface uses a self-signed certificate until an organisation certificate is imported, and
+- **HTTPS only.** The web interface uses a self-signed certificate until an organization certificate is imported, and
   warns 30 days before an imported certificate expires.
 - **Sign-in with roles.** *Viewer* (dashboard and status), *Technician* (also points, mappings and the Activity log)
   and *Admin* (everything). Accounts lock for 15 minutes after five failed sign-ins.

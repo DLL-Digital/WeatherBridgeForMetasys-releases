@@ -1,8 +1,8 @@
 # Third-party notices
 
 Weather Bridge for Metasys is proprietary software (see [LICENSE](LICENSE)). It includes the open-source components
-below, each under its own licence, and uses the data services listed after them. These notices are installed with the
-program (`THIRD-PARTY-NOTICES.md` in the install folder) and summarised in the built-in Help under *About, trademarks
+below, each under its own license, and uses the data services listed after them. These notices are installed with the
+program (`THIRD-PARTY-NOTICES.md` in the install folder) and summarized in the built-in Help under *About, trademarks
 and licenses*.
 
 ## Trademarks
@@ -17,12 +17,12 @@ GitHub is a trademark of GitHub, Inc. Names are used only to identify the system
 
 ## Software components shipped with the program
 
-| Component | Version | Licence | Copyright |
+| Component | Version | License | Copyright |
 |---|---|---|---|
 | .NET runtime and ASP.NET Core (including Blazor, Kestrel and ASP.NET Core Identity), installed privately with the program | 10.0 | MIT | © .NET Foundation and Contributors |
-| Microsoft.EntityFrameworkCore, Microsoft.EntityFrameworkCore.Relational, Microsoft.EntityFrameworkCore.Sqlite, Microsoft.EntityFrameworkCore.Abstractions | 10.0.12 | MIT | © Microsoft Corporation |
-| Microsoft.AspNetCore.Identity.EntityFrameworkCore | 10.0.12 | MIT | © Microsoft Corporation |
-| Microsoft.Data.Sqlite | 10.0.12 | MIT | © Microsoft Corporation |
+| Microsoft.EntityFrameworkCore, Microsoft.EntityFrameworkCore.Relational, Microsoft.EntityFrameworkCore.Sqlite, Microsoft.EntityFrameworkCore.Abstractions | 10.0.16 | MIT | © Microsoft Corporation |
+| Microsoft.AspNetCore.Identity.EntityFrameworkCore | 10.0.16 | MIT | © Microsoft Corporation |
+| Microsoft.Data.Sqlite | 10.0.16 | MIT | © Microsoft Corporation |
 | Microsoft.Extensions.Hosting.WindowsServices | 10.0.13 | MIT | © Microsoft Corporation |
 | Microsoft.Extensions.Http.Resilience, .Resilience, .Telemetry and related Microsoft.Extensions packages | 10.10.0 | MIT | © Microsoft Corporation |
 | System.Security.Cryptography.ProtectedData, System.ServiceProcess.ServiceController | 10.0.13 | MIT | © Microsoft Corporation |
@@ -30,7 +30,7 @@ GitHub is a trademark of GitHub, Inc. Names are used only to identify the system
 | Polly.Core, Polly.Extensions, Polly.RateLimiting | 8.4.2 | BSD-3-Clause | © 2024 App vNext |
 | Serilog, Serilog.AspNetCore, Serilog.Extensions.Hosting, Serilog.Extensions.Logging, Serilog.Formatting.Compact, Serilog.Settings.Configuration, Serilog.Sinks.Console, Serilog.Sinks.Debug, Serilog.Sinks.File | 4.3.0 / 10.0.0 / 7.0.0 | Apache-2.0 | © Serilog Contributors |
 | Serilog.Sinks.EventLog | 4.0.0 | Apache-2.0 | © Serilog Contributors |
-| SQLitePCLRaw (core, provider, bundle and the e_sqlite3 native library build) | 2.1.12 | Apache-2.0 | © 2014-2024 SourceGear, LLC |
+| SQLitePCLRaw (core, provider, bundle and the e_sqlite3 native library build) | 2.1.14 | Apache-2.0 | © 2014-2024 SourceGear, LLC |
 | SQLite (inside e_sqlite3.dll) | 3.x | Public domain | D. Richard Hipp and the SQLite developers |
 | Bootstrap (CSS, `wwwroot/lib/bootstrap`) | 5.3.3 | MIT | © 2011-2024 The Bootstrap Authors |
 | WiX Toolset runtime (installer dialogs and custom action framework, inside the MSI only) | 5.0.2 | MS-RL | © .NET Foundation and contributors |
@@ -42,7 +42,7 @@ The .NET runtime's own third-party notices are at
 <https://github.com/dotnet/runtime/blob/main/THIRD-PARTY-NOTICES.TXT> and ASP.NET Core's at
 <https://github.com/dotnet/aspnetcore/blob/main/THIRD-PARTY-NOTICES.txt>.
 
-## Licence texts
+## License texts
 
 ### MIT
 
@@ -124,10 +124,10 @@ SQLite is in the public domain (<https://sqlite.org/copyright.html>).
 The bridge reads weather data from these services. Each has its own terms; the site operator must follow them,
 including holding any key or subscription they require.
 
-| Source | Used for | Licence and terms | What the bridge does to meet them |
+| Source | Used for | License and terms | What the bridge does to meet them |
 |---|---|---|---|
-| OpenWeather (<https://openweathermap.org/>): Current Weather, 5 Day / 3 Hour Forecast, One Call 3.0, Air Pollution | Current conditions, forecasts, alerts, air quality | Governed by OpenWeather's terms of service and the operator's price plan (<https://openweather.co.uk/storage/app/media/Terms/Openweather_terms_and_conditions_of_sale.pdf>), which take precedence. OpenWeather's site also describes open licences (CC BY-SA 4.0 for data, ODbL for databases) for some plans; check which apply to the operator's plan. OpenWeather asks for attribution with a link to openweathermap.org. | Uses the operator's own API key. The dashboard credits "Weather data from OpenWeather" with a link; Help credits it too. |
-| MET Norway Locationforecast (<https://api.met.no/>) | Backup current conditions and forecast | Norwegian Licence for Open Government Data (NLOD) 2.0 and Creative Commons Attribution 4.0 (CC BY 4.0), <https://api.met.no/doc/License>; terms of service <https://api.met.no/doc/TermsOfService>. Attribution to "The Norwegian Meteorological Institute (MET Norway)" is required. | Sends an identifying User-Agent with the operator's contact, honours If-Modified-Since / Expires caching and the request rate limits. While it is in use, the dashboard credits "Data from The Norwegian Meteorological Institute (MET Norway), CC BY 4.0" with links; Help credits it too. |
+| OpenWeather (<https://openweathermap.org/>): Current Weather, 5 Day / 3 Hour Forecast, One Call 3.0, Air Pollution | Current conditions, forecasts, alerts, air quality | Governed by OpenWeather's terms of service and the operator's price plan (<https://openweather.co.uk/storage/app/media/Terms/Openweather_terms_and_conditions_of_sale.pdf>), which take precedence. OpenWeather's site also describes open licenses (CC BY-SA 4.0 for data, ODbL for databases) for some plans; check which apply to the operator's plan. OpenWeather asks for attribution with a link to openweathermap.org. | Uses the operator's own API key. The dashboard credits "Weather data from OpenWeather" with a link; Help credits it too. |
+| MET Norway Locationforecast (<https://api.met.no/>) | Backup current conditions and forecast | Norwegian Licence for Open Government Data (NLOD) 2.0 and Creative Commons Attribution 4.0 (CC BY 4.0), <https://api.met.no/doc/License>; terms of service <https://api.met.no/doc/TermsOfService>. Attribution to "The Norwegian Meteorological Institute (MET Norway)" is required. | Sends an identifying User-Agent with the operator's contact, honors If-Modified-Since / Expires caching and the request rate limits. While it is in use, the dashboard credits "Data from The Norwegian Meteorological Institute (MET Norway), CC BY 4.0" with links; Help credits it too. |
 | US National Weather Service API (<https://api.weather.gov/>) | Optional measured current conditions and alerts for US sites | Information produced by the US government's National Weather Service is in the public domain in the United States (<https://www.weather.gov/disclaimer>). The API requires an identifying User-Agent. Use does not imply NWS endorsement. | Sends an identifying User-Agent with the operator's contact. The dashboard names the NWS station in use. |
 | GitHub releases API (<https://api.github.com/>) | Optional update check (off by default) | GitHub Terms of Service | Sends a User-Agent and reads the latest release only. |
 

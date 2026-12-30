@@ -2,13 +2,13 @@ Weather Bridge for Metasys - End User License Agreement
 
 Copyright (c) 2026 DLL Technologies LLC. All rights reserved.
 
-This agreement is between you (the person or organisation installing or using the software, the "Licensee") and
+This agreement is between you (the person or organization installing or using the software, the "Licensee") and
 DLL Technologies LLC, publishing as DLL Digital (the "Licensor"). By installing, copying or using Weather Bridge for
 Metasys (the "Software"), including its installer, program files, documentation and built-in help, you agree to these
 terms. If you do not agree, do not install or use the Software.
 
 1. LICENSE GRANT
-   The Licensor grants the Licensee a non-exclusive, non-transferable, non-sublicensable licence to install and use
+   The Licensor grants the Licensee a non-exclusive, non-transferable, non-sublicensable license to install and use
    the released binaries of the Software (the installer published by the Licensor and the files it installs), on the
    Licensee's own servers, for the Licensee's own building automation sites or for sites the Licensee operates or
    services for its customers.
@@ -19,7 +19,7 @@ terms. If you do not agree, do not install or use the Software.
        others, other than installing it at the sites described in section 1;
    (b) reverse engineer, decompile, disassemble or otherwise try to derive the source code of the Software;
    (c) modify, adapt, translate or create derivative works of the Software;
-   (d) remove or alter any copyright, trademark, licence or other notice in the Software.
+   (d) remove or alter any copyright, trademark, license or other notice in the Software.
 
 3. OWNERSHIP
    The Software is licensed, not sold. The Licensor keeps all rights, title and interest in the Software. All rights
@@ -37,7 +37,7 @@ terms. If you do not agree, do not install or use the Software.
    Controls International plc or its subsidiaries (JCI). Metasys is a registered trademark of Johnson Controls; all
    other trademarks belong to their owners. The Software is not a JCI product, is not supported by JCI, and has no ties
    to JCI. It interacts with Metasys only through its published API. The Licensee is responsible for holding the
-   Metasys licences (such as MONCMD-API) that its use requires.
+   Metasys licenses (such as MONCMD-API) that its use requires.
 
 6. NO WARRANTY
    THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
@@ -56,7 +56,7 @@ terms. If you do not agree, do not install or use the Software.
    NOT ALLOW THESE EXCLUSIONS OR LIMITATIONS, SO THEY APPLY ONLY TO THE EXTENT THE LAW ALLOWS.
 
 8. TERMINATION
-   This licence ends automatically if the Licensee breaches it. On termination the Licensee must stop using the
+   This license ends automatically if the Licensee breaches it. On termination the Licensee must stop using the
    Software and uninstall it. Sections 3 to 7 and 9 survive termination.
 
 9. GENERAL
